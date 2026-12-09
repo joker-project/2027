@@ -57,7 +57,7 @@ To encourage research in humor-aware information retrieval, JOKER 2024 introduce
 
 ## How to participate
 
-In order to participate, you should sign up at the [CLEF](https://clef-labs-registration.dipintra.it/) website. The registration closes on April 23, 2026.
+In order to participate, you should sign up at the [CLEF](https://clef-labs-registration.dipintra.it/) website. The registration closes on April 23, 2027.
 
 All team members should join the JOKER mailing list:
 [https://groups.google.com/u/4/g/joker-project](https://groups.google.com/u/4/g/joker-project). 
