@@ -46,15 +46,13 @@ To encourage research in humor-aware information retrieval, JOKER 2024 introduce
 
 ---
 
-* **November 17, 2025**: CLEF tracks registration opens
-* **April 23, 2026**: CLEF tracks registration closes
-* ~~**May 7, 2026**: End of Evaluation Cycle [submission of runs]~~
-* **June 1, 2026**: End of Evaluation Cycle [submission of runs]~~
-* ~~**May 28, 2026**: Submission of Participant Papers [CEUR-WS]~~
-* **June 8, 2026**: Submission of Participant Papers [CEUR-WS]
-* **June 30, 2026:** Notification of Acceptance for Participant Papers [CEUR-WS]
-* **July 6, 2026**: Camera Ready Copy of Participant Papers
-* **21-24 September 2026**: CLEF 2026 Conference
+* **December XX, 2026**: CLEF tracks registration opens
+* **April XX, 2027**: CLEF tracks registration closes
+* **May XX, 2027**: End of Evaluation Cycle [submission of runs]
+* **June XX, 2027**: Submission of Participant Papers [CEUR-WS]
+* **June XX, 2027:** Notification of Acceptance for Participant Papers [CEUR-WS]
+* **July XX, 2027**: Camera Ready Copy of Participant Papers
+* **7-10 September 2027**: CLEF 2027 Conference
 
 
 ## How to participate
