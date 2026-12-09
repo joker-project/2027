@@ -6,12 +6,12 @@
 {% include navbar.md %}
 
 <br>
-  <h1 align="center">CLEF 2026 JOKER Track:</h1>
-  <h2 align="center">Humour Detection, Search, and Translation</h2> 
+  <h1 align="center">CLEF 2027 JOKER Track:</h1>
+  <h2 align="center">Humor Generation, Translation, and Search</h2> 
 
 ### How to participate
 
-In order to participate, you should sign up at the [CLEF](https://clef-labs-registration.dipintra.it/) website. The registration closes on April 23, 2026.
+To participate, sign up at the [CLEF](https://clef-labs-registration.dipintra.it/) website. The registration closes on April 23, 2027.
 
 All team members should join the JOKER mailing list:
 [https://groups.google.com/u/4/g/joker-project](https://groups.google.com/u/4/g/joker-project). 
@@ -21,15 +21,15 @@ The data will be made available to all registered participants.
 ### Tasks 
 <!--, evaluation setup, and metrics-->
 
-* **Task 1: Humour-aware information retrieval** Retrieving short humorous texts from a document collection based on a given query. The retrieved texts should fulfill the dual criteria of being relevant to the query and being instances of wordplay.
-  * English
-  * French
-  * Hinglish
-* **Task 2: Wordplay Translation** Translating English punning jokes into French and Spanish. Translations should aim to preserve, to the extent possible, both the form and meaning of the original wordplay.
-* **Task 3: Onomastic Wordplay Translation** The objective of the task is to translate onomastic wordplay from English to French. Such wordplay is widely used as a rhetorical device in novels, poetry, and plays
-* **Task 4: Humour Generation** guided creativity
-  * Final leaderboards: [English](./leaderboards/en.html) · [Spanish](./leaderboards/es.html) · [French](./leaderboards/fr.html) ([overview](./leaderboards/), [CSV](./leaderboards/task4_leaderboard_all.csv))
-* **JOKER 2022-2024 revisited** Previous tasks by popular requests (pun detection EN/FR/ES, pun location EN/FR/ES
+  - **Task 1 Humor Generation**: Generate humorous text from a given context
+    - We offer English, French, Hinglish, Spanish (tbc), and Russian (tbc) subtasks.   
+  - **Task 2 Humor Translation**: Translate puns and wordplay across linguistic and cultural boundaries
+    - We offer English-French puns, Hinglish-English humor, English-Hinglish humor (tbc), and Onomastic wordplay (En-Fr) subtasks.
+  - **Task 3 Humor Search**: Retrieve short humorous texts from multilingual collections given a topical query
+    - We offer English, Hinglish, French (tbc), and Russian (tbc) subtasks.
+
+We also welcome papers exploring earlier JOKER data, but we permit one CEUR paper per track/team, not per (sub)task.
+
 <!--* **Task 4: Controlled Creativity** Identifying and avoiding hallucination. This is a possible new task coordinated between a number of tracks dealing with text generation tasks. The translation of humorous texts can require considerable creative effort, as a literal translation does not preserve the wordplay.-->
  
 
